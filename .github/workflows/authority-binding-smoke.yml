@@ -1,6 +1,8 @@
 name: authority-binding-smoke
 
 on:
+  push:
+    branches: [ research/authority-binding-smoke ]
   pull_request:
     branches: [ main ]
   workflow_dispatch:
